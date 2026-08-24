@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTurf } from '../context/TurfContext';
+import turfLogo from '../assets/turf-logo.png';
 
 export const Footer = ({ onNavigate }) => {
   const { turfInfo, switchRole } = useTurf();
@@ -23,7 +24,7 @@ export const Footer = ({ onNavigate }) => {
           <div>
             <div style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-main)', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
               <img 
-                src="/turf-logo.png" 
+                src={turfLogo} 
                 alt="Turf Mymensingh" 
                 style={{ 
                   width: '46px', 

@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { useTurf } from '../context/TurfContext';
+import turfLogo from '../assets/turf-logo.png';
 import { Sparkles, CheckCircle2 } from 'lucide-react';
 
 export const LoginPopModal = () => {
@@ -76,7 +77,7 @@ export const LoginPopModal = () => {
             margin: '0 auto'
           }}>
             <img 
-              src="/turf-logo.png" 
+              src={turfLogo} 
               alt="Turf Mymensingh" 
               style={{
                 width: '100%',

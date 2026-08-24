@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useTurf } from '../context/TurfContext';
+import turfLogo from '../assets/turf-logo.png';
 import { 
   ShieldCheck, 
   User, 
@@ -63,7 +64,7 @@ export const Navbar = ({ activeView, setActiveView }) => {
           className="brand-logo-hover"
         >
           <img 
-            src="/turf-logo.png" 
+            src={turfLogo} 
             alt="Turf Mymensingh Logo" 
             style={{
               width: '54px',

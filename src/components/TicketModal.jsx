@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTurf } from '../context/TurfContext';
+import turfLogo from '../assets/turf-logo.png';
 import { 
   X, 
   Printer, 
@@ -68,7 +69,7 @@ export const TicketModal = () => {
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
               <img 
-                src="/turf-logo.png" 
+                src={turfLogo} 
                 alt="Turf Mymensingh" 
                 style={{ width: '40px', height: '40px', borderRadius: '50%', objectFit: 'contain', backgroundColor: '#ffffff', border: '1px solid var(--border-color)' }} 
               />
